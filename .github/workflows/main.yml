@@ -31,7 +31,7 @@ jobs:
           context: ./my-project
           file: ./my-project/Dockerfile
           push: true
-          tags: pavansw/apache-ubuntu-demo:latest
+          tags: hajagulkarashish/apache-ubuntu-demo:latest
 
   # ======================================================
   # JOB 2: DEPLOY
@@ -50,11 +50,11 @@ jobs:
       - name: Pull and Run Container
         run: |
           echo "Step 1: Pulling the image we just built..."
-          docker pull pavansw/apache-ubuntu-demo:latest
+          docker pull hajagulkarashish/apache-ubuntu-demo:latest
 
           echo "Step 2: Starting the container..."
           docker run -d --name my-apache-server -p 80:80 \
-            pavansw/apache-ubuntu-demo:latest
+            hajagulkarashish/apache-ubuntu-demo:latest
 
           echo "Step 3: Verifying the container is running..."
           docker ps
