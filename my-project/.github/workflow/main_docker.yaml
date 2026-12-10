@@ -1,7 +1,7 @@
 name: Build and Deploy Apache on Ubuntu 
 on: 
 push: 
-branches: [ "main" ] 
+branches: [ "master" ] 
 jobs: 
 # ====================================================== 
 # JOB 1: BUILD & PUSH 
